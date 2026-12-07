@@ -1,11 +1,22 @@
 class Solution {
 public:
     int minimumBuckets(string hamsters) {
-        if (("H" + hamsters + "H").contains("HHH"))
-            return -1;
-        int pairs = 0;
-        for (auto i = hamsters.find("H.H"); i != string::npos; i = hamsters.find("H.H", i + 3))
-            ++pairs;
-        return ranges::count(hamsters, 'H') - pairs;
+        const int n = hamsters.size();
+        int buckets = 0;
+
+        for (int i = 0; i < n; ++i) {
+            if (hamsters[i] != 'H') continue;
+
+            if (i + 1 < n && hamsters[i + 1] == '.') {
+                ++buckets;
+                i += 2; // Bucket at i + 1 also feeds any hamster at i + 2
+            } else if (i > 0 && hamsters[i - 1] == '.') {
+                ++buckets;
+            } else {
+                return -1;
+            }
+        }
+
+        return buckets;
     }
 };
