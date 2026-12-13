@@ -8,7 +8,7 @@
 
 | Language | Runtime | Memory | Date | Submission |
 | --- | --- | --- | --- | --- |
-| [C++](./solution.cpp) | 0 ms | 8.1 MB | 2026-12-13 | [link](https://leetcode.com/submissions/detail/2215781417/) |
+| [C++](./solution.cpp) | 0 ms | 8 MB | 2026-12-13 | [link](https://leetcode.com/submissions/detail/2215795979/) |
 
 ## Problem
 
