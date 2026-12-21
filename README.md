@@ -6,7 +6,7 @@ My accepted solutions from LeetCode, Codeforces, AtCoder, CSES and more.
 
 Synced automatically by SolveSync.
 
-**Total solved:** 672
+**Total solved:** 676
 
 ## Codeforces
 
@@ -179,11 +179,11 @@ Solutions organized by difficulty rating.
 
 Solutions organized by contest type.
 
-**Solved:** 17
+**Solved:** 21
 
 | Contest type | Solved |
 | --- | --- |
-| ABC | 17 |
+| ABC | 21 |
 
 ## Repovive
 
