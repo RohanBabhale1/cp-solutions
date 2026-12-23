@@ -6,7 +6,7 @@ My accepted solutions from LeetCode, Codeforces, AtCoder, CSES and more.
 
 Synced automatically by SolveSync.
 
-**Total solved:** 682
+**Total solved:** 683
 
 ## Codeforces
 
@@ -25,7 +25,7 @@ Solutions by RohanBabhale1, organized by difficulty rating.
 
 Solutions organized by primary topic folder.
 
-**Solved:** 313
+**Solved:** 314
 
 | Topic | Solved |
 | --- | --- |
@@ -36,7 +36,7 @@ Solutions organized by primary topic folder.
 | design | 1 |
 | divide-and-conquer | 1 |
 | dynamic-programming | 2 |
-| hash-table | 19 |
+| hash-table | 20 |
 | linked-list | 7 |
 | math | 55 |
 | misc | 57 |
@@ -198,5 +198,5 @@ Solutions from Repovive contests and practice.
 | contest-28 | 3 |
 | contest-29 | 4 |
 
-*Last updated: 2026-12-22*
+*Last updated: 2026-12-23*
 <!-- solvesync:end -->
