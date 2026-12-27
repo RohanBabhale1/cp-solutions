@@ -1,18 +1,15 @@
 class Solution {
 public:
     string trafficSignal(int timer) {
-        vector<string> dp(1000);
-
-        dp[0] = "Green";
-        dp[1] = "Invalid";
-        dp[30] = "Orange";
-        dp[31] = "Red";
-        dp[91] = "Invalid";
-
-        for (int c = 1; c <= timer; c++) {
-            if (!dp[c].empty()) continue;
-            dp[c] = dp[c - 1];
+        if (timer == 0) {
+            return "Green";
         }
-        return dp[timer];
+        if (timer == 30) {
+            return "Orange";
+        }
+        if (timer > 30 && timer <= 90) {
+            return "Red";
+        }
+        return "Invalid";
     }
 };
