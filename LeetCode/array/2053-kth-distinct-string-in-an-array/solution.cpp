@@ -5,9 +5,6 @@ public:
         for(auto u:arr) {
             mp[u]++;
         }
-        for(auto m:mp ){
-            cout<<"first:"<<m.first << " "<< m.second<<endl;
-        }
         int  c = 0;
         for(auto s: arr){
             if(mp[s]==1) {
