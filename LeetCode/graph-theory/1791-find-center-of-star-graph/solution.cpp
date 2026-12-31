@@ -4,9 +4,10 @@ public:
         unordered_set<int> seen;
         for (const auto& row : edges) {
             for (int num : row) {
-                if (!seen.insert(num).second) {
+                if (seen.count(num)) {
                     return num;
                 }
+                seen.insert(num);
             }
         }
         return -1;
