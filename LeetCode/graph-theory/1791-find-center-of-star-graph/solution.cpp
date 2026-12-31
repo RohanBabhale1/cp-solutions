@@ -1,15 +1,9 @@
 class Solution {
 public:
     int findCenter(vector<vector<int>>& edges) {
-        unordered_set<int> seen;
-        for (const auto& row : edges) {
-            for (int num : row) {
-                if (seen.count(num)) {
-                    return num;
-                }
-                seen.insert(num);
-            }
+        if(edges[1][0] == edges[0][0] || edges[1][0] == edges[0][1]){
+            return edges[1][0];
         }
-        return -1;
+        return edges[1][1];
     }
 };
