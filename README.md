@@ -6,7 +6,7 @@ My accepted solutions from LeetCode, Codeforces, AtCoder, CSES and more.
 
 Synced automatically by SolveSync.
 
-**Total solved:** 699
+**Total solved:** 700
 
 ## Codeforces
 
@@ -25,12 +25,12 @@ Solutions by RohanBabhale1, organized by difficulty rating.
 
 Solutions organized by primary topic folder.
 
-**Solved:** 325
+**Solved:** 326
 
 | Topic | Solved |
 | --- | --- |
 | array | 132 |
-| binary-search | 1 |
+| binary-search | 2 |
 | database | 1 |
 | depth-first-search | 1 |
 | design | 1 |
@@ -199,5 +199,5 @@ Solutions from Repovive contests and practice.
 | contest-28 | 3 |
 | contest-29 | 4 |
 
-*Last updated: 2026-12-31*
+*Last updated: 2027-01-01*
 <!-- solvesync:end -->
