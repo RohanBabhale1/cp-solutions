@@ -6,19 +6,21 @@ My accepted solutions from LeetCode, Codeforces, AtCoder, CSES and more.
 
 Synced automatically by SolveSync.
 
-**Total solved:** 700
+**Total solved:** 703
 
 ## Codeforces
 
 Solutions by RohanBabhale1, organized by difficulty rating.
 
-**Solved:** 42
+**Solved:** 45
 
 | Difficulty | Solved |
 | --- | --- |
-| 800 | 6 |
+| 800 | 7 |
+| 900 | 1 |
 | 1000 | 2 |
 | 1100 | 2 |
+| 1500 | 1 |
 | Unrated | 32 |
 
 ## LeetCode
