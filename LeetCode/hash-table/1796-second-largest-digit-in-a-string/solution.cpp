@@ -1,22 +1,13 @@
 class Solution {
 public:
     int secondHighest(string s) {
-        int freq[10] = {0};
-
-        for (unsigned char ch : s) {
-            if (isdigit(ch)) {
-                freq[ch - '0']++;
+        bool seen = false;
+        for (char d : "9876543210"sv)
+            if (s.contains(d)) {
+                if (seen)
+                    return d - '0';
+                seen = true;
             }
-        }
-        int k = 1;
-        for (int i = 9; i >= 0; i--) {
-            if (freq[i]) {
-                if(k==0) {
-                    return i;
-                }
-                k--;
-            }
-        }
         return -1;
     }
 };
